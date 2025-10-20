@@ -62,7 +62,7 @@ async def create_cookie_tracker(user_id: str, name: str = "Cookie Tracker"):
     conn.close()
     
     # Render domain'ini kullan
-    domain = "https://your-app-name.onrender.com"
+    domain = "https://renderhelelelele.onrender.com"
     tracker_url = f"{domain}/track/{tracker_id}"
     
     return {
